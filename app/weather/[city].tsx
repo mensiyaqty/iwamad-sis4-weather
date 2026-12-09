@@ -172,7 +172,7 @@ export default function WeatherScreen() {
                 },
               ]}
             >
-              {Math.round(data.current.temperature)}°C
+              {Math.round(data.temperature)}°C
             </Text>
 
             <Text
@@ -185,7 +185,7 @@ export default function WeatherScreen() {
                 },
               ]}
             >
-              {describeWeather(data.current.weatherCode)}
+              {describeWeather(data.weatherCode)}
             </Text>
 
             <View
@@ -216,7 +216,7 @@ export default function WeatherScreen() {
                   },
                 ]}
               >
-                {data.current.humidity}%
+                {data.humidity}%
               </Text>
             </View>
           </View>
